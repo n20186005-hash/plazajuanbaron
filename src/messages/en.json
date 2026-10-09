@@ -11,16 +11,16 @@
     "backToHome": "Back to Home"
   },
   "hero": {
-    "title": "Plaza Juan Barón (Santo Domingo)",
-    "imageAlt": "Plaza Juan Barón - Main view in Santo Domingo, Dominican Republic",
+    "title": "Plaza Juan Barón in Santo Domingo",
+    "imageAlt": "Night aerial view of the illuminated Plaza Juan Barón by the Caribbean Sea in Santo Domingo",
     "subtitle": "The Perfect Intersection of Caribbean Sea Breeze and Santo Domingo Nightlife",
     "rating": "4.5",
-    "reviewCount": "10,991",
-    "hours": "Daily 16:00–00:00",
+    "reviewCount": "11,014 reviews",
+    "hours": "Free access · Lively from 16:00",
     "openMaps": "View Location",
-    "statusOpen": "🟢 Open Now",
-    "statusClosed": "🔴 Closed (opens 16:00)",
-    "sunset": "Sunset"
+    "localTime": "Local time",
+    "sunset": "Sunset",
+    "ratingNote": "Google Maps rating · checked October 2026"
   },
   "intro": {
     "title": "About Plaza Juan Barón",
@@ -28,7 +28,7 @@
     "visitGuide": {
       "title": "Visiting Tips",
       "items": [
-        "Park is open daily 16:00–00:00",
+        "Access to the plaza is free; food stalls and rides come alive from mid-afternoon",
         "Comfortable walking shoes are recommended",
         "Bring a camera to capture the park's beautiful scenery",
         "Carry enough water and sunscreen",
@@ -46,7 +46,7 @@
   },
   "route": {
     "title": "Tour Route & Tips",
-    "overview": "Best way to visit: Arrive around 17:30, take a walk along the seaside promenade to enjoy the stunning Caribbean sunset. After nightfall (the plaza is open until midnight), enjoy an authentic dinner at the food stalls and feel the passionate local music and atmosphere.",
+    "overview": "Best way to visit: Arrive around 17:30, take a walk along the seaside promenade to enjoy the stunning Caribbean sunset. After nightfall (the stalls usually stay open until about midnight), enjoy an authentic dinner at the food stalls and feel the passionate local music and atmosphere.",
     "steps": [
       "Start at the main entrance at P.º Pdte. Billini.",
       "Walk along the paths and enjoy the park's landscapes and greenery.",
@@ -94,21 +94,22 @@
     "addressValue": "F474+RWW, P.º Pdte. Billini, Santo Domingo 10208, Dominican Republic",
     "plusCode": "Plus Code",
     "plusCodeValue": "F474+RWW Santo Domingo 10208, Dominican Republic",
-    "phone": "Official Phone",
-    "phoneValue": "+1 809-689-9476"
+    "phone": "Phone (Google Maps listing)",
+    "phoneValue": "+1 809-689-9476",
+    "phoneNote": "Note: the phone number shown is the one published on the plaza's public Google Maps listing; this website is not an official contact or booking channel."
   },
   "hours": {
     "title": "Opening Hours",
-    "outdoor": "Park Opening Hours",
-    "outdoorTime": "16:00–00:00",
-    "lighthouse": "Best Time to Visit",
-    "summer": "Afternoon to Evening",
-    "summerTime": "Afternoon or evening visits offer the best experience",
-    "winter": "Recommended Visit Time",
-    "winterTime": "After 16:00",
-    "warning": "Important Notes",
-    "warningTime": "Recommended to verify latest information before visiting",
-    "tip": "Afternoon to evening visits offer the best experience"
+    "outdoor": "Plaza access (public space)",
+    "outdoorTime": "Free access · no fixed admission schedule",
+    "lighthouse": "Food stalls & amusement rides",
+    "summer": "From mid-afternoon",
+    "summerTime": "Approximately 16:00 to 00:00 (may vary by day)",
+    "winter": "Best time to visit",
+    "winterTime": "At sunset and in the evening",
+    "warning": "A note on the hours",
+    "warningTime": "Stalls and rides set their own schedules and times may vary; verify with official sources before your visit",
+    "tip": "Sunset and evening visits offer the best experience"
   },
   "tickets": {
     "title": "Important Information",
@@ -144,82 +145,32 @@
     "title": "Stunning Photos",
     "subtitle": "The Charm of Plaza Juan Barón",
     "captions": [
-      "Square panoramic view",
-      "Park landscape",
-      "Leisure area",
-      "Square scenery",
-      "Natural landscape",
-      "Walking paths",
-      "Cultural landscape",
-      "Square features",
-      "Leisure atmosphere",
-      "Green space",
-      "Square culture",
-      "Full square view",
-      "Leisure style",
-      "Natural traces",
-      "Cultural landscape",
-      "Natural scenery",
-      "Park landscape",
-      "Leisure facilities"
+      "Night aerial view of the illuminated Plaza Juan Barón by the Caribbean Sea",
+      "\"Para la Memoria Histórica\" memorial plaque facing the sea in the plaza gardens",
+      "Ferris wheel of the fairground area next to the food stalls",
+      "Plaza office building named Plaza Juan Barón, with palms and the Ferris wheel behind",
+      "Wooden swing facing the coast at sunset, in the plaza's green area",
+      "Seafront promenade with palm trees under a purple sunset sky",
+      "Green area with palms by the rocky Malecón shoreline",
+      "Palm trees and the \"SD\" heart sculpture facing the Caribbean Sea",
+      "Rainbow over the Caribbean Sea after rain, seen from the plaza",
+      "Plaza fair with amusement rides and Ferris wheel on a clear day",
+      "Colourful children's roller coaster next to the promenade",
+      "Fairground ride lit up at dusk",
+      "Fairground rides with a palm tree in the foreground, seen from the walkway",
+      "Seafront walkway with palms and green areas",
+      "Waves breaking on the Malecón rocky breakwater",
+      "Rocky shore at sunset with sun rays over the Caribbean Sea",
+      "Seafront promenade at dusk with street lamps and sea views",
+      "Obelisco Hembra covered in murals, next to the Malecón of Santo Domingo"
     ],
     "viewAll": "View more photos on Google Maps",
     "showAllPhotos": "Show All Photos"
   },
   "reviews": {
     "title": "Visitor Reviews",
-    "declaration": "Review information can be viewed via Google Maps (external link).",
-    "moreReviews": "View More Reviews on Google Maps",
-    "items": [
-      {
-        "name": "Carlos Rivera",
-        "date": "2 months ago",
-        "rating": 5,
-        "text": "A very beautiful urban park. The environment is unforgettable, highly recommended for relaxation and leisure."
-      },
-      {
-        "name": "María González",
-        "date": "3 weeks ago",
-        "rating": 5,
-        "text": "Amazing urban park. The environment is very beautiful. This is an important part of Santo Domingo's public leisure space."
-      },
-      {
-        "name": "Juan Pérez",
-        "date": "1 month ago",
-        "rating": 4,
-        "text": "Very interesting place to feel the local cultural atmosphere. Afternoon visits recommended when the weather is most comfortable."
-      },
-      {
-        "name": "Ana Torres",
-        "date": "Over 6 months ago",
-        "rating": 5,
-        "text": "An important public space in Santo Domingo. The scenery of the park is pleasant, a must-visit place in Santo Domingo."
-      },
-      {
-        "name": "Roberto Silva",
-        "date": "2 years ago",
-        "rating": 4,
-        "text": "Great urban park experience. The environment is wonderful, and there are many urban landscapes nearby."
-      },
-      {
-        "name": "Sofía Méndez",
-        "date": "Over 6 months ago",
-        "rating": 5,
-        "text": "Beautiful square, full of the charm of Dominican culture. The scenery is unforgettable, definitely worth a visit."
-      },
-      {
-        "name": "Miguel Herrera",
-        "date": "3 months ago",
-        "rating": 4,
-        "text": "Interesting urban venue. Experience culture up close, recommend protecting the environment."
-      },
-      {
-        "name": "Laura Vargas",
-        "date": "1 month ago",
-        "rating": 5,
-        "text": "Cultural gem of Santo Domingo. This park is an ideal place to relax, definitely worth experiencing."
-      }
-    ]
+    "declaration": "Plaza Juan Barón holds a 4.5 out of 5 rating on Google Maps, with 11,014 reviews (checked October 2026). This site does not reproduce individual reviews: to read the original visitor opinions, see the official Google Maps listing.",
+    "moreReviews": "View More Reviews on Google Maps"
   },
   "mapSection": {
     "title": "Location & Map",
@@ -579,13 +530,15 @@
     "title": "Tide Times",
     "subtitle": "Tides in Santo Domingo are small, but knowing when high and low tide fall makes a seafront walk or rocky-shore visit calmer and safer.",
     "todayTag": "Today's tides",
+    "nextTag": "Upcoming tides",
     "upcomingTitle": "Tide times — next 6 days",
     "high": "High tide",
     "low": "Low tide",
     "tipsTitle": "By the sea — quick tips",
     "tipLow": "Around low tide: more of the rocky shore and shallows are exposed — great for close-up exploring and photos, but the rocks can be slippery.",
     "tipHigh": "Around high tide: water sits closer to the promenade; when waves pick up, keep off the outer edge of the seawall and the rocks.",
-    "tipNote": "Tide data is an astronomical prediction; actual levels are affected by wind and waves — always follow on-site warnings."
+    "tipNote": "Tide data is an astronomical prediction; actual levels are affected by wind and waves — always follow on-site warnings.",
+    "updated": "Prediction generated: {date}"
   },
   "seasonalGuide": {
     "title": "Plan your visit by season",

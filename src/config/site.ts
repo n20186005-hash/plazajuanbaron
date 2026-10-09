@@ -4,7 +4,9 @@
  */
 export const SITE = {
   domain: 'plazajuanbaron.com',
-  baseUrl: 'https://plazajuanbaron.com',
+  // Canonical host — unified to www (matches the Google Business Profile website
+  // field); the middleware 308-redirects apex + http traffic here.
+  baseUrl: 'https://www.plazajuanbaron.com',
 
   // ---- Entity: Plaza Juan Barón (Santo Domingo) ----
   fullName: 'Plaza Juan Barón',
@@ -23,7 +25,14 @@ export const SITE = {
   phoneDisplay: '+1 809-689-9476',
   phoneE164: '+18096899476',
   rating: '4.5',
-  reviewCount: '10,991',
+  reviewCount: '11,014',
+  // Snapshot date shown on the page ("checked October 2026") — keep in sync with
+  // the hero/reviews messages when the numbers above are refreshed.
+  ratingCheckedLabel: {
+    es: 'Calificación de Google Maps · verificada en octubre de 2026',
+    en: 'Google Maps rating · checked October 2026',
+    zh: 'Google Maps 评分 · 2026 年 10 月核实',
+  },
 
   // ---- Maps ----
   mapsShareUrl: 'https://maps.app.goo.gl/fCbQA7H9PcK9PDJF6',

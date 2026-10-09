@@ -5,6 +5,10 @@ export const routing = defineRouting({
   locales: ['zh', 'en', 'es'],
   defaultLocale: 'es',
   localePrefix: 'always',
+  // Disable Accept-Language negotiation: the crawl report showed Googlebot
+  // hitting `/` and being sent to /en. Spanish is the primary market, so `/`
+  // must always resolve to /es.
+  localeDetection: false,
   pathnames: {
     '/': '/',
     '/privacy-policy': '/privacy-policy',

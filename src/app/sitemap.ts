@@ -1,5 +1,6 @@
 import { MetadataRoute } from 'next';
 import { SITE } from '@/config/site';
+import { TOPIC_SLUGS } from '@/lib/topics';
 
 export const dynamic = 'force-static';
 
@@ -17,6 +18,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
         lastModified: new Date(),
         changeFrequency: route === '' ? 'weekly' : 'monthly',
         priority: route === '' ? 1 : 0.5,
+      });
+    }
+
+    // Long-tail topic guides (Spanish-first content, localized per language)
+    for (const slug of TOPIC_SLUGS) {
+      sitemap.push({
+        url: `${baseUrl}/${locale}/${slug}`,
+        lastModified: new Date(),
+        changeFrequency: 'monthly',
+        priority: 0.8,
       });
     }
   }

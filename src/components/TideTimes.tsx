@@ -62,8 +62,20 @@ export default function TideTimes({
 
   if (!data || data.days.length === 0) return null;
 
+  // Client-side freshness check: if the visitor's "today" (Santo Domingo time)
+  // is not the snapshot's first day, don't label it as "today's tides".
+  let firstIsToday = true;
+  try {
+    const todayIso = new Intl.DateTimeFormat('en-CA', {
+      timeZone: 'America/Santo_Domingo',
+    }).format(new Date());
+    firstIsToday = data.days[0].date === todayIso;
+  } catch {
+    // keep default
+  }
+
   const today = data.days[0];
-  const upcoming = data.days.slice(1, 7);
+  const upcoming = firstIsToday ? data.days.slice(1, 7) : data.days.slice(0, 6);
 
   const meterText = (m: number) => `${Math.round(m * 100)} cm`;
 
@@ -95,7 +107,7 @@ export default function TideTimes({
           }}
         >
           <div className="flex flex-wrap items-baseline justify-between gap-2 mb-5">
-            <p className="font-display text-lg font-semibold">📅 {t('todayTag')}</p>
+            <p className="font-display text-lg font-semibold">📅 {firstIsToday ? t('todayTag') : t('nextTag')}</p>
             <p className="text-sm" style={{ color: 'rgba(255,255,255,0.85)' }}>
               {fullDate(today.date, locale)}
             </p>
@@ -190,6 +202,11 @@ export default function TideTimes({
           <p className="text-xs mt-3 leading-relaxed" style={{ color: 'rgba(255,255,255,0.65)' }}>
             {t('tipNote')}
           </p>
+          {data.generated && (
+            <p className="text-xs mt-1.5 leading-relaxed" style={{ color: 'rgba(255,255,255,0.65)' }}>
+              {tRaw('updated', { date: data.generated.slice(0, 10) })}
+            </p>
+          )}
         </div>
       </div>
     </section>

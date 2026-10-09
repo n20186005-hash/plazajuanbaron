@@ -7,6 +7,7 @@ import BasicInfo from '@/components/BasicInfo';
 import HistoryTimeline from '@/components/HistoryTimeline';
 import LocationSection from '@/components/LocationSection';
 import NearbySection from '@/components/NearbySection';
+import TopicLinks from '@/components/TopicLinks';
 import RouteSection from '@/components/RouteSection';
 import HoursSection from '@/components/HoursSection';
 import TicketsSection from '@/components/TicketsSection';
@@ -40,7 +41,21 @@ export default async function HomePage({ params }: Props) {
   // committed build-time snapshots, so these sections always render real data.
   const [weather, tide] = await Promise.all([getWeatherData(), getTideData()]);
 
-  // 1. TouristAttraction + Park structured data (with @id + image + NAP + Google rating)
+  // Freshness guard (P0 from the SEO audit): the tide snapshot is generated at
+  // build time. If the deployed build is older than "today" in Santo Domingo,
+  // drop stale days so the page never presents expired rows as "today's tides";
+  // if nothing is left the section hides itself.
+  const todayIso = new Intl.DateTimeFormat('en-CA', {
+    timeZone: 'America/Santo_Domingo',
+  }).format(new Date());
+  const freshTide =
+    tide && tide.days.length > 0
+      ? { ...tide, days: tide.days.filter((d) => d.date >= todayIso) }
+      : null;
+
+  // 1. TouristAttraction + Park structured data (with @id + image + NAP).
+  // Note: no aggregateRating — the Google Maps score is shown on the page with
+  // its source and check date instead (per Google's structured-data guidance).
   const attractionLd = {
     '@context': 'https://schema.org',
     '@type': ['TouristAttraction', 'Park'],
@@ -69,11 +84,6 @@ export default async function HomePage({ params }: Props) {
       longitude: SITE.longitude,
     },
     hasMap: SITE.mapsShareUrl,
-    aggregateRating: {
-      '@type': 'AggregateRating',
-      ratingValue: SITE.rating,
-      reviewCount: Number(SITE.reviewCount.replace(/,/g, '')),
-    },
     sameAs: [SITE.mapsShareUrl, SITE.govtTourismUrl],
   };
 
@@ -103,12 +113,13 @@ export default async function HomePage({ params }: Props) {
         <Intro />
         <BasicInfo />
         <WeatherForecast data={weather} locale={locale} />
-        <TideTimes data={tide} locale={locale} />
+        <TideTimes data={freshTide} locale={locale} />
         <SeasonalGuide messages={messages.seasonalGuide} />
         <HistoryTimeline />
         <CultureSection />
         <LocationSection />
         <NearbySection />
+        <TopicLinks locale={locale} />
         <RouteSection />
         <HoursSection />
         <TicketsSection />

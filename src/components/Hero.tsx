@@ -71,6 +71,9 @@ export default function Hero({ weather }: { weather: WeatherPayload | null }) {
 
           {/* Status and live weather widget */}
           <StatusWeatherWidget weather={weatherPill} />
+          <p className="text-white/50 text-xs mt-3 animate-fade-in-up animation-delay-200">
+            {t('ratingNote')}
+          </p>
         </div>
       </div>
 

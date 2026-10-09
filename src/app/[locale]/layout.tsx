@@ -34,7 +34,7 @@ export async function generateMetadata({
   const localeMap: Record<string, string> = {
     zh: 'zh_CN',
     en: 'en_US',
-    es: 'es_ES',
+    es: 'es_DO',
   };
 
   return {
@@ -44,10 +44,11 @@ export async function generateMetadata({
     alternates: {
       canonical: selfUrl,
       languages: {
-        zh: zhUrl,
-        en: enUrl,
         es: esUrl,
-        'x-default': zhUrl,
+        en: enUrl,
+        'zh-Hans': zhUrl,
+        // Spanish is the primary market (Santo Domingo)
+        'x-default': esUrl,
       } as Record<string, string>,
     },
     manifest: '/manifest.webmanifest',

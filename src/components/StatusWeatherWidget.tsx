@@ -9,54 +9,47 @@ export type WeatherPill = {
   sunset: string | null;
 };
 
+/**
+ * Shows the local clock in Santo Domingo next to the live weather.
+ * The previous "Open now / Closed" toggle was removed (SEO audit P0): the
+ * plaza is a free public space without a fixed admission schedule, so a
+ * binary open/closed claim based on a hardcoded 16:00–00:00 window was
+ * misleading.
+ */
 export default function StatusWeatherWidget({
   weather,
 }: {
   weather: WeatherPill | null;
 }) {
   const t = useTranslations('hero');
-  const [isOpen, setIsOpen] = useState(false);
   const [timeStr, setTimeStr] = useState('');
 
   useEffect(() => {
-    const checkStatus = () => {
-      // Santo Domingo is in America/Santo_Domingo (UTC-4)
+    const tick = () => {
       const now = new Date();
-      const options: Intl.DateTimeFormatOptions = {
-        timeZone: 'America/Santo_Domingo',
-        hour: 'numeric',
-        minute: 'numeric',
-        hour12: false,
-      };
-
-      const timeInSD = now.toLocaleTimeString('en-US', options);
-      setTimeStr(timeInSD);
-
-      const hour = parseInt(timeInSD.split(':')[0], 10);
-
-      // Open between 16:00 and 00:00 (which means 16 to 23)
-      if (hour >= 16 || hour === 0) {
-        setIsOpen(true);
-      } else {
-        setIsOpen(false);
-      }
+      setTimeStr(
+        now.toLocaleTimeString('en-US', {
+          timeZone: 'America/Santo_Domingo',
+          hour: 'numeric',
+          minute: 'numeric',
+          hour12: false,
+        })
+      );
     };
-
-    checkStatus();
-    const interval = setInterval(checkStatus, 60000); // update every minute
+    tick();
+    const interval = setInterval(tick, 60000);
     return () => clearInterval(interval);
   }, []);
 
   return (
     <div className="flex flex-wrap items-center gap-4 mt-4">
-      {/* Status */}
+      {/* Local time */}
       <div className="flex items-center gap-2 bg-white/15 backdrop-blur-sm rounded-full px-4 py-2">
-        <div
-          className={`w-2.5 h-2.5 rounded-full ${isOpen ? 'bg-green-500 animate-pulse' : 'bg-red-500'}`}
-        />
-        <span className="text-white text-sm font-medium">
-          {isOpen ? t('statusOpen') : t('statusClosed')}
-        </span>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="white" strokeWidth="2">
+          <circle cx="12" cy="12" r="10" />
+          <polyline points="12 6 12 12 16 14" />
+        </svg>
+        <span className="text-white text-sm font-medium">{t('localTime')}</span>
         {timeStr && <span className="text-white/60 text-xs tabular-nums">{timeStr}</span>}
       </div>
 

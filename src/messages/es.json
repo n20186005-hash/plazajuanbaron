@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Plaza Juan Barón | Parque y Gastronomía en el Malecón de Santo Domingo",
-    "description": "Visita la Plaza Juan Barón en el Malecón de Santo Domingo: restaurantes, comida rápida, juegos infantiles, eventos y vistas al mar. Consulta horarios y ubicación."
+    "title": "Plaza Juan Barón, Santo Domingo | Horario y Qué Hacer",
+    "description": "Descubre Plaza Juan Barón en Santo Domingo: cómo llegar, horarios, actividades, vistas al mar, comida y consejos para visitar el Malecón."
   },
   "header": {
     "home": "Inicio",
@@ -11,16 +11,16 @@
     "backToHome": "Volver al Inicio"
   },
   "hero": {
-    "title": "Plaza Juan Barón (Santo Domingo)",
-    "imageAlt": "Plaza Juan Barón - Vista principal en Santo Domingo, República Dominicana",
+    "title": "Plaza Juan Barón en Santo Domingo",
+    "imageAlt": "Vista aérea nocturna de la Plaza Juan Barón iluminada junto al Mar Caribe en Santo Domingo",
     "subtitle": "La intersección perfecta de la brisa del Mar Caribe y la vida nocturna de Santo Domingo",
-    "rating": "4.5",
-    "reviewCount": "10,991",
-    "hours": "Diariamente 16:00–00:00",
+    "rating": "4,5",
+    "reviewCount": "11.014 reseñas",
+    "hours": "Acceso libre · Ambiente desde las 16:00",
     "openMaps": "Ver Ubicación",
-    "statusOpen": "🟢 Abierto ahora",
-    "statusClosed": "🔴 Cerrado (abre a las 16:00)",
-    "sunset": "Atardecer"
+    "localTime": "Hora local",
+    "sunset": "Atardecer",
+    "ratingNote": "Calificación de Google Maps · verificada en octubre de 2026"
   },
   "intro": {
     "title": "Sobre Plaza Juan Barón",
@@ -28,7 +28,7 @@
     "visitGuide": {
       "title": "Consejos de Visita",
       "items": [
-        "El parque está abierto diariamente de 16:00 a 00:00",
+        "El acceso a la plaza es libre y gratuito; los puestos de comida y los juegos se activan desde media tarde",
         "Se recomienda usar calzado cómodo para caminar",
         "Lleva una cámara para capturar los hermosos paisajes del parque",
         "Lleva suficiente agua y protector solar",
@@ -46,7 +46,7 @@
   },
   "route": {
     "title": "Ruta y Consejos",
-    "overview": "Mejor forma de visitar: Llegue alrededor de las 17:30, dé un paseo por el paseo marítimo para disfrutar del impresionante atardecer caribeño. Al caer la noche (la plaza está abierta hasta la medianoche), disfrute de una cena auténtica en los puestos de comida y sienta la apasionada música y atmósfera local.",
+    "overview": "Mejor forma de visitar: Llegue alrededor de las 17:30, dé un paseo por el paseo marítimo para disfrutar del impresionante atardecer caribeño. Al caer la noche (los puestos suelen estar abiertos hasta la medianoche), disfrute de una cena auténtica en los puestos de comida y sienta la apasionada música y atmósfera local.",
     "steps": [
       "Comienza en la entrada principal en P.º Pdte. Billini.",
       "Camina por los senderos y disfruta de los paisajes del parque y el follaje.",
@@ -94,21 +94,22 @@
     "addressValue": "F474+RWW, P.º Pdte. Billini, Santo Domingo 10208, República Dominicana",
     "plusCode": "Código Plus",
     "plusCodeValue": "F474+RWW Santo Domingo 10208, República Dominicana",
-    "phone": "Teléfono Oficial",
-    "phoneValue": "+1 809-689-9476"
+    "phone": "Teléfono (ficha de Google Maps)",
+    "phoneValue": "+1 809-689-9476",
+    "phoneNote": "Nota: el teléfono mostrado corresponde a la ficha pública de la plaza en Google Maps; este sitio web no es un canal oficial de contacto ni de reservas."
   },
   "hours": {
     "title": "Horarios de Apertura",
-    "outdoor": "Horario del Parque",
-    "outdoorTime": "16:00–00:00",
-    "lighthouse": "Mejor Época para Visitar",
-    "summer": "Tarde y Noche",
-    "summerTime": "Las visitas por la tarde o noche ofrecen la mejor experiencia",
-    "winter": "Hora Recomendada para Visitar",
-    "winterTime": "Después de las 16:00",
-    "warning": "Notas Importantes",
-    "warningTime": "Se recomienda verificar la información más reciente antes de visitar",
-    "tip": "Las visitas por la tarde o noche ofrecen la mejor experiencia"
+    "outdoor": "Acceso a la plaza (espacio público)",
+    "outdoorTime": "Acceso libre · sin horario fijo de entrada",
+    "lighthouse": "Puestos de comida y juegos mecánicos",
+    "summer": "Desde media tarde",
+    "summerTime": "Aproximadamente de 16:00 a 00:00 (puede variar según el día)",
+    "winter": "Mejor momento para visitar",
+    "winterTime": "Al atardecer y por la noche",
+    "warning": "Nota sobre los horarios",
+    "warningTime": "Los horarios de los puestos y atracciones los gestiona cada concesionario y pueden variar; verifica en fuentes oficiales antes de tu visita",
+    "tip": "Las visitas al atardecer y por la noche ofrecen la mejor experiencia"
   },
   "tickets": {
     "title": "Información Importante",
@@ -144,82 +145,32 @@
     "title": "Fotos Impresionantes",
     "subtitle": "El Encanto de Plaza Juan Barón",
     "captions": [
-      "Vista panorámica de la plaza",
-      "Paisaje del parque",
-      "Área de ocio",
-      "Paisaje de la plaza",
-      "Paisaje natural",
-      "Senderos para caminatas",
-      "Paisaje cultural",
-      "Estilo de la plaza",
-      "Ambiente de ocio",
-      "Espacio verde",
-      "Cultura de la plaza",
-      "Vista completa de la plaza",
-      "Estilo de ocio",
-      "Rastros naturales",
-      "Cultura natural",
-      "Paisaje natural",
-      "Paisaje del parque",
-      "Instalaciones de ocio"
+      "Vista aérea nocturna de la Plaza Juan Barón iluminada junto al Mar Caribe",
+      "Placa conmemorativa «Para la Memoria Histórica» frente al mar en los jardines de la plaza",
+      "Rueda de la fortuna del área de diversiones junto a los puestos de comida",
+      "Edificio de la oficina de la plaza con el nombre Plaza Juan Barón, palmeras y la rueda de la fortuna al fondo",
+      "Columpio de madera frente a la costa al atardecer, en la zona verde de la plaza",
+      "Paseo marítimo con palmeras bajo un cielo morado al atardecer",
+      "Zona verde con palmeras junto a la costa rocosa del Malecón",
+      "Palmeras y la escultura de corazón «SD» frente al Mar Caribe",
+      "Arcoíris sobre el mar Caribe tras la lluvia, visto desde la plaza",
+      "Feria de la plaza con juegos mecánicos y rueda de la fortuna un día despejado",
+      "Montaña rusa infantil de colores junto al paseo marítimo",
+      "Atracción mecánica de la feria iluminada al anochecer",
+      "Zona de juegos mecánicos con una palmera en primer plano, vista desde el paseo",
+      "Paseo peatonal junto al mar con palmeras y zonas verdes",
+      "Olas rompiendo contra el rompeolas de rocas del Malecón",
+      "Costa rocosa al atardecer con rayos de sol sobre el mar Caribe",
+      "Paseo marítimo al anochecer con farolas y vista al mar",
+      "Obelisco Hembra pintado con murales, junto al Malecón de Santo Domingo"
     ],
     "viewAll": "Ver más fotos en Google Maps",
     "showAllPhotos": "Mostrar Todas las Fotos"
   },
   "reviews": {
     "title": "Reseñas de Visitantes",
-    "declaration": "La información de las reseñas se puede ver a través de Google Maps (enlace externo).",
-    "moreReviews": "Ver Más Reseñas en Google Maps",
-    "items": [
-      {
-        "name": "Carlos Rivera",
-        "date": "hace 2 meses",
-        "rating": 5,
-        "text": "Un parque urbano muy hermoso. El ambiente es inolvidable, muy recomendable para relajarse y disfrutar del ocio."
-      },
-      {
-        "name": "María González",
-        "date": "hace 3 semanas",
-        "rating": 5,
-        "text": "Parque urbano asombroso. El ambiente es muy hermoso. Esta es una parte importante del espacio de ocio público de Santo Domingo."
-      },
-      {
-        "name": "Juan Pérez",
-        "date": "hace 1 mes",
-        "rating": 4,
-        "text": "Lugar muy interesante para sentir el ambiente cultural local. Se recomiendan las visitas por la tarde cuando el clima es más cómodo."
-      },
-      {
-        "name": "Ana Torres",
-        "date": "hace más de 6 meses",
-        "rating": 5,
-        "text": "Un espacio público importante en Santo Domingo. El paisaje del parque es agradable, un lugar imprescindible en Santo Domingo."
-      },
-      {
-        "name": "Roberto Silva",
-        "date": "hace 2 años",
-        "rating": 4,
-        "text": "Excelente experiencia de parque urbano. El ambiente es maravilloso, y hay muchos paisajes urbanos cercanos."
-      },
-      {
-        "name": "Sofía Méndez",
-        "date": "hace más de 6 meses",
-        "rating": 5,
-        "text": "Hermosa plaza, llena del encanto de la cultura dominicana. El paisaje es inolvidable, definitivamente vale la pena visitarlo."
-      },
-      {
-        "name": "Miguel Herrera",
-        "date": "hace 3 meses",
-        "rating": 4,
-        "text": "Lugar urbano interesante. Experimento la cultura de cerca, recomiendo proteger el medio ambiente."
-      },
-      {
-        "name": "Laura Vargas",
-        "date": "hace 1 mes",
-        "rating": 5,
-        "text": "Gema cultural de Santo Domingo. Este parque es un lugar ideal para relajarse, definitivamente vale la pena experimentarlo."
-      }
-    ]
+    "declaration": "La Plaza Juan Barón tiene una calificación de 4,5 sobre 5 en Google Maps, con 11.014 reseñas (verificada en octubre de 2026). Este sitio no reproduce reseñas individuales: para leer las opiniones originales de los visitantes, consulta la ficha oficial en Google Maps.",
+    "moreReviews": "Ver Más Reseñas en Google Maps"
   },
   "mapSection": {
     "title": "Ubicación y Mapa",
@@ -579,13 +530,15 @@
     "title": "Las Mareas",
     "subtitle": "Las mareas en Santo Domingo son pequeñas, pero conocer la hora de la pleamar y la bajamar hace más seguro y tranquilo pasear junto al mar o explorar las rocas.",
     "todayTag": "Mareas de hoy",
+    "nextTag": "Próximas mareas",
     "upcomingTitle": "Mareas — próximos 6 días",
     "high": "Pleamar",
     "low": "Bajamar",
     "tipsTitle": "Junto al mar — consejos rápidos",
     "tipLow": "Alrededor de la bajamar: quedan más expuestas las rocas y las aguas poco profundas, ideales para explorar y hacer fotos; ojo, la roca resbala.",
     "tipHigh": "Alrededor de la pleamar: el agua se acerca más al paseo; si hay oleaje, no te asomes al borde exterior del malecón ni a las rocas.",
-    "tipNote": "El dato de marea es una predicción astronómica; el nivel real depende del viento y el oleaje. Respeta siempre las señales de seguridad."
+    "tipNote": "El dato de marea es una predicción astronómica; el nivel real depende del viento y el oleaje. Respeta siempre las señales de seguridad.",
+    "updated": "Predicción generada: {date}"
   },
   "seasonalGuide": {
     "title": "Organiza tu visita según la temporada",

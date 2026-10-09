@@ -29,6 +29,9 @@ export default function BasicInfo() {
             <InfoCard title={t('address')} value={t('addressValue')} />
           </div>
         </div>
+        <p className="text-xs mt-4" style={{ color: 'var(--text-muted)' }}>
+          {t('phoneNote')}
+        </p>
       </div>
     </section>
   );
