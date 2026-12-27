@@ -23,8 +23,6 @@ import AmenitiesSection from '@/components/AmenitiesSection';
 import CultureSection from '@/components/CultureSection';
 import SeasonalGuide from '@/components/SeasonalGuide';
 import Footer from '@/components/Footer';
-import { getWeatherData } from '@/lib/weather';
-import { getTideData } from '@/lib/tide';
 
 type Props = {
   params: Promise<{ locale: string }>;
@@ -36,22 +34,6 @@ export default async function HomePage({ params }: Props) {
 
   const messages = (await import(`@/messages/${locale}.json`)).default as any;
   const selfUrl = `${SITE.baseUrl}/${locale}`;
-
-  // Live weather + tide feed fetched server-side (with cache); both fall back to
-  // committed build-time snapshots, so these sections always render real data.
-  const [weather, tide] = await Promise.all([getWeatherData(), getTideData()]);
-
-  // Freshness guard (P0 from the SEO audit): the tide snapshot is generated at
-  // build time. If the deployed build is older than "today" in Santo Domingo,
-  // drop stale days so the page never presents expired rows as "today's tides";
-  // if nothing is left the section hides itself.
-  const todayIso = new Intl.DateTimeFormat('en-CA', {
-    timeZone: 'America/Santo_Domingo',
-  }).format(new Date());
-  const freshTide =
-    tide && tide.days.length > 0
-      ? { ...tide, days: tide.days.filter((d) => d.date >= todayIso) }
-      : null;
 
   // 1. TouristAttraction + Park structured data (with @id + image + NAP).
   // Note: no aggregateRating — the Google Maps score is shown on the page with
@@ -109,11 +91,11 @@ export default async function HomePage({ params }: Props) {
 
       <Header />
       <main>
-        <Hero weather={weather} />
+        <Hero />
         <Intro />
         <BasicInfo />
-        <WeatherForecast data={weather} locale={locale} />
-        <TideTimes data={freshTide} locale={locale} />
+        <WeatherForecast />
+        <TideTimes />
         <SeasonalGuide messages={messages.seasonalGuide} />
         <HistoryTimeline />
         <CultureSection />

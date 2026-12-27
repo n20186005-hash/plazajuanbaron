@@ -1,20 +1,9 @@
 import { useTranslations } from 'next-intl';
-import StatusWeatherWidget, { type WeatherPill } from './StatusWeatherWidget';
-import { conditionEmoji, formatLocalClock, type WeatherPayload } from '@/lib/weather';
+import StatusWeatherWidget from './StatusWeatherWidget';
 
-export default function Hero({ weather }: { weather: WeatherPayload | null }) {
+export default function Hero() {
   const t = useTranslations('hero');
   const mapsUrl = "https://maps.app.goo.gl/fCbQA7H9PcK9PDJF6";
-
-  const weatherPill: WeatherPill | null = weather
-    ? {
-        emoji: conditionEmoji(weather.current.weather_code),
-        tempC: Math.round(weather.current.temperature_2m),
-        sunset: weather.daily.sunset?.[0]
-          ? formatLocalClock(weather.daily.sunset[0], 'en')
-          : null,
-      }
-    : null;
 
   return (
     <section className="relative min-h-screen flex items-end pb-16 sm:pb-24 overflow-hidden">
@@ -69,8 +58,8 @@ export default function Hero({ weather }: { weather: WeatherPayload | null }) {
             </a>
           </div>
 
-          {/* Status and live weather widget */}
-          <StatusWeatherWidget weather={weatherPill} />
+          {/* Local time */}
+          <StatusWeatherWidget weather={null} />
           <p className="text-white/50 text-xs mt-3 animate-fade-in-up animation-delay-200">
             {t('ratingNote')}
           </p>

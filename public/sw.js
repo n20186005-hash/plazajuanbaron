@@ -1,5 +1,5 @@
 /* Plaza Juan Barón - PWA Service Worker */
-const CACHE = 'plazajuanbaron-v1';
+const CACHE = 'plazajuanbaron-v2';
 const PRECACHE = ['/', '/manifest.webmanifest', '/icons/icon-192.png', '/icons/icon-512.png'];
 
 self.addEventListener('install', (event) => {

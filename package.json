@@ -11,10 +11,7 @@
     "deploy": "opennextjs-cloudflare build && opennextjs-cloudflare deploy",
     "cf:types": "wrangler types",
     "lint": "next lint",
-    "prebuild": "node scripts/fetch-weather.mjs && node scripts/fetch-tide.mjs",
-    "images:optimize": "node scripts/optimize-images.mjs",
-    "fetch:weather": "node scripts/fetch-weather.mjs",
-    "fetch:tide": "node scripts/fetch-tide.mjs"
+    "images:optimize": "node scripts/optimize-images.mjs"
   },
   "dependencies": {
     "next": "^15.1.0",

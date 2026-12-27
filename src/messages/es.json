@@ -221,7 +221,7 @@
       },
       {
         "heading": "3. Servicios de Terceros",
-        "content": "Nuestro sitio web puede utilizar servicios de terceros como Google Maps (para mapas integrados y datos de ubicación), Google Analytics (para análisis de tráfico) y Unsplash (para imágenes). Estos servicios tienen sus propias políticas de privacidad."
+        "content": "Nuestro sitio web puede utilizar servicios de terceros como Google Maps (para mapas integrados y datos de ubicación), Google Analytics (para análisis de tráfico) y Unsplash (para imágenes). Estos servicios tienen sus propias políticas de privacidad. El sitio no solicita automáticamente datos meteorológicos ni de mareas. Solo al abrir los enlaces de pronóstico se accede al servicio externo correspondiente."
       },
       {
         "heading": "4. Sus Derechos",
@@ -449,6 +449,15 @@
       }
     ]
   },
+  "officialForecasts": {
+    "weatherTitle": "El tiempo en Santo Domingo",
+    "weatherDescription": "Consulta los pronósticos y avisos oficiales antes de salir al Malecón.",
+    "wmoLink": "Pronóstico para Santo Domingo (OMM)",
+    "onametLink": "Boletines de meteorología dominicanos (ONAMET)",
+    "marineTitle": "Condiciones del mar en el Caribe",
+    "marineDescription": "El boletín describe el viento y el oleaje mar adentro en la región. Los horarios y niveles de marea de Santo Domingo no se publican aquí.",
+    "marineLink": "Boletín regional del Caribe (NOAA/NHC)"
+  },
   "weatherSection": {
     "title": "El Tiempo en Santo Domingo",
     "subtitle": "Condiciones en vivo y pronóstico a 7 días para ayudarte a planificar. Antes de salir, confirma siempre el pronóstico de tu servicio meteorológico local.",
@@ -582,7 +591,7 @@
   },
   "amenitiesSection": {
     "title": "Servicios y Equipamientos para el Visitante",
-    "intro": "Para que organices mejor tu visita, aquí tienes una guía objetiva de los tipos de servicios disponibles en la plaza y su entorno. Este sitio es un proyecto educativo sin fines de lucro: no recomendamos marcas ni establecimientos concretos, solo categorías de servicios, para mantener la neutralidad y la objetividad.",
+    "intro": "Para que organices mejor tu visita, aquí tienes una guía objetiva de los tipos de servicios disponibles en la plaza y su entorno. Este sitio es un proyecto educativo independiente: no recomendamos marcas ni establecimientos concretos, solo categorías de servicios, para mantener la neutralidad y la objetividad.",
     "items": [
       {
         "label": "Baños públicos (WC)",

@@ -221,7 +221,7 @@
       },
       {
         "heading": "3. Third-Party Services",
-        "content": "Our website may use third-party services such as Google Maps (for embedded maps and location data), Google Analytics (for traffic analysis), and Unsplash (for images). These services have their own privacy policies."
+        "content": "Our website may use third-party services such as Google Maps (for embedded maps and location data), Google Analytics (for traffic analysis), and Unsplash (for images). These services have their own privacy policies. This site does not automatically request weather or tide data. External forecast services are accessed only when you follow their links."
       },
       {
         "heading": "4. Your Rights",
@@ -449,6 +449,15 @@
       }
     ]
   },
+  "officialForecasts": {
+    "weatherTitle": "Weather in Santo Domingo",
+    "weatherDescription": "Check the official forecasts and advisories before heading to the Malecón.",
+    "wmoLink": "Santo Domingo forecast (WMO)",
+    "onametLink": "Dominican weather bulletins (ONAMET)",
+    "marineTitle": "Caribbean marine conditions",
+    "marineDescription": "The bulletin covers regional offshore wind and waves. Santo Domingo tide times and levels are not published here.",
+    "marineLink": "Caribbean offshore bulletin (NOAA/NHC)"
+  },
   "weatherSection": {
     "title": "Weather in Santo Domingo",
     "subtitle": "Live conditions and a 7-day outlook to help you plan — always confirm with your local meteorological service before heading out.",
@@ -582,7 +591,7 @@
   },
   "amenitiesSection": {
     "title": "Visitor Facilities & Services",
-    "intro": "To help you plan your visit, here is an objective overview of the service types available at the plaza and its surroundings. This is a non-profit educational site: we do not recommend specific brands or venues, only categories of services, to stay neutral and objective.",
+    "intro": "To help you plan your visit, here is an objective overview of the service types available at the plaza and its surroundings. This is a independent educational site: we do not recommend specific brands or venues, only categories of services, to stay neutral and objective.",
     "items": [
       {
         "label": "Public toilets (WC)",
